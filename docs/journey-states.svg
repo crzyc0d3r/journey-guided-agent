@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="642" height="1161" viewBox="0 0 642 1161" role="img" aria-labelledby="title description">
+  <title id="title">Loan journey from the initial question through eligibility and document checks to a terminal decision.</title>
+  <desc id="description">Start → ask_loan_type. ask_loan_type → collect_details (loan type captured). collect_details → eligibility_check (amount + income captured). eligibility_check → ask_documents (eligible). eligibility_check → end_ineligible (not eligible). ask_documents → process_docs (documents provided). process_docs → end_approved (docs valid). process_docs → end_invalid_docs (docs invalid). end_approved → End. end_ineligible → End. end_invalid_docs → End.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-file" class="glyph"><path d="M4 10h16l5 6h19v25H4ZM4 22h40M12 31h13"/></g>
+    <g id="i-join" class="glyph"><circle cx="10" cy="8" r="5"/><circle cx="24" cy="40" r="5"/><circle cx="38" cy="8" r="5"/><path d="M10 13c0 12 14 7 14 22m14-22c0 12-14 7-14 22"/></g>
+    <g id="i-play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
+    <g id="i-send" class="glyph"><path d="M3 20 44 5 30 44l-9-16ZM21 28 44 5M21 28l-4 12 9-5"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="640" height="1159" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M399,68.32 C399,78.46 399,89.8 399,100.69" class="edge-bg"/><path d="M399,68.32 C399,78.46 399,89.8 399,100.69" class="edge"/><polygon class="arrow" points="402.61,100.34 399,110.64 395.4,100.34"/></g>
+    <g class="gray"><path d="M399,183.31 C399,203.63 399,229.94 399,252.44" class="edge-bg"/><path d="M399,183.31 C399,203.63 399,229.94 399,252.44" class="edge"/><polygon class="arrow" points="402.61,252.33 399,262.63 395.4,252.33"/></g>
+    <g class="gray"><path d="M399,335.4 C399,361.17 399,397.17 399,425.88" class="edge-bg"/><path d="M399,335.4 C399,361.17 399,397.17 399,425.88" class="edge"/><polygon class="arrow" points="402.61,425.49 399,435.79 395.4,425.49"/></g>
+    <g class="gray"><path d="M368.68,508.28 C362.79,515.51 356.92,523.31 352,531.02 342.46,545.97 333.75,563.32 326.64,579.01" class="edge-bg"/><path d="M368.68,508.28 C362.79,515.51 356.92,523.31 352,531.02 342.46,545.97 333.75,563.32 326.64,579.01" class="edge"/><polygon class="arrow" points="330.09,580.13 322.65,588.12 323.49,577.24"/></g>
+    <g class="gray"><path d="M427.18,508.33 C432.3,515.5 437.22,523.26 441,531.02 462.6,575.3 475.94,630.25 483.35,668.71" class="edge-bg"/><path d="M427.18,508.33 C432.3,515.5 437.22,523.26 441,531.02 462.6,575.3 475.94,630.25 483.35,668.71" class="edge"/><polygon class="arrow" points="486.87,667.93 485.19,678.72 479.78,669.24"/></g>
+    <g class="gray"><path d="M275.4,660.32 C270.31,667.31 265.82,675.01 263,683.01 254.38,707.49 255.85,736.33 259.82,760.03" class="edge-bg"/><path d="M275.4,660.32 C270.31,667.31 265.82,675.01 263,683.01 254.38,707.49 255.85,736.33 259.82,760.03" class="edge"/><polygon class="arrow" points="263.3,759.01 261.72,769.81 256.22,760.39"/></g>
+    <g class="gray"><path d="M214.51,842.35 C203.99,849.35 193.39,857.03 184,865.01 166.49,879.88 149.21,898.37 134.92,915" class="edge-bg"/><path d="M214.51,842.35 C203.99,849.35 193.39,857.03 184,865.01 166.49,879.88 149.21,898.37 134.92,915" class="edge"/><polygon class="arrow" points="137.91,917.04 128.52,922.6 132.4,912.4"/></g>
+    <g class="gray"><path d="M286.87,842.3 C296.12,863 308.15,889.93 318.32,912.7" class="edge-bg"/><path d="M286.87,842.3 C296.12,863 308.15,889.93 318.32,912.7" class="edge"/><polygon class="arrow" points="321.54,911.08 322.45,921.96 314.96,914.02"/></g>
+    <g class="gray"><path d="M170.74,994.45 C197.48,1007.09 228.15,1021.59 255.91,1034.72" class="edge-bg"/><path d="M170.74,994.45 C197.48,1007.09 228.15,1021.59 255.91,1034.72" class="edge"/><polygon class="arrow" points="257.12,1031.3 264.89,1038.96 254.03,1037.82"/></g>
+    <g class="gray"><path d="M496.54,751.5 C503.83,806.55 510.77,917.64 464,994 454.09,1010.18 439.54,1023.67 423.84,1034.68" class="edge-bg"/><path d="M496.54,751.5 C503.83,806.55 510.77,917.64 464,994 454.09,1010.18 439.54,1023.67 423.84,1034.68" class="edge"/><polygon class="arrow" points="426.14,1037.48 415.55,1040.11 422.2,1031.45"/></g>
+    <g class="gray"><path d="M339,994.3 C339,1004.44 339,1015.78 339,1026.66" class="edge-bg"/><path d="M339,994.3 C339,1004.44 339,1015.78 339,1026.66" class="edge"/><polygon class="arrow" points="342.61,1026.32 339,1036.62 335.4,1026.32"/></g>
+    <g class="ink"><rect class="node" x="326" y="0" width="146" height="68" rx="26"/><circle class="well" cx="357" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(343.8,20.8) scale(.55)"/><text x="420" y="40" class="main">Start</text></g>
+    <g class="blue"><rect class="node" x="300.5" y="115.02" width="197" height="68" rx="26"/><circle class="well" cx="331.5" cy="149.02" r="20"/><use xlink:href="#i-send" transform="translate(318.3,135.82) scale(.55)"/><text x="420" y="155.02" class="main">ask_loan_type</text></g>
+    <g class="green"><rect class="node" x="300" y="267.02" width="198" height="68" rx="26"/><circle class="well" cx="331" cy="301.02" r="20"/><use xlink:href="#i-join" transform="translate(317.8,287.82) scale(.55)"/><text x="420" y="307.02" class="main">collect_details</text></g>
+    <g class="violet"><rect class="node" x="292" y="440.02" width="214" height="68" rx="26"/><circle class="well" cx="323" cy="474.02" r="20"/><use xlink:href="#i-shield" transform="translate(309.8,460.82) scale(.55)"/><text x="420" y="480.02" class="main">eligibility_check</text></g>
+    <g class="blue"><rect class="node" x="203.5" y="592.01" width="209" height="68" rx="26"/><circle class="well" cx="234.5" cy="626.01" r="20"/><use xlink:href="#i-file" transform="translate(221.3,612.81) scale(.55)"/><text x="329" y="632.01" class="main">ask_documents</text></g>
+    <g class="blue"><rect class="node" x="392.5" y="683.01" width="197" height="68" rx="26"/><circle class="well" cx="423.5" cy="717.01" r="20"/><use xlink:href="#i-stack" transform="translate(410.3,703.81) scale(.55)"/><text x="512" y="723.01" class="main">end_ineligible</text></g>
+    <g class="blue"><rect class="node" x="176.5" y="774.01" width="191" height="68" rx="26"/><circle class="well" cx="207.5" cy="808.01" r="20"/><use xlink:href="#i-play" transform="translate(194.3,794.81) scale(.55)"/><text x="293" y="814.01" class="main">process_docs</text></g>
+    <g class="violet"><rect class="node" x="0" y="926" width="200" height="68" rx="26"/><circle class="well" cx="31" cy="960" r="20"/><use xlink:href="#i-shield" transform="translate(17.8,946.8) scale(.55)"/><text x="121" y="966" class="main">end_approved</text></g>
+    <g class="blue"><rect class="node" x="227.5" y="926" width="223" height="68" rx="26"/><circle class="well" cx="258.5" cy="960" r="20"/><use xlink:href="#i-stack" transform="translate(245.3,946.8) scale(.55)"/><text x="360" y="966" class="main">end_invalid_docs</text></g>
+    <g class="ink"><rect class="node" x="266" y="1041" width="146" height="68" rx="26"/><circle class="well" cx="297" cy="1075" r="20"/><use xlink:href="#i-check" transform="translate(283.8,1061.8) scale(.55)"/><text x="360" y="1081" class="main">End</text></g>
+    <g class="gray"><rect class="pill" x="403" y="210.02" width="168" height="30" rx="10"/><text x="487" y="230.62" class="badge">loan type captured</text></g>
+    <g class="gray"><rect class="pill" x="403" y="362.02" width="160" height="51" rx="10"/><text x="483" y="382.62" class="badge">amount + income</text><text x="483" y="403.62" class="badge">captured</text></g>
+    <g class="gray"><rect class="pill" x="356" y="535.02" width="79" height="30" rx="10"/><text x="395.5" y="555.62" class="badge">eligible</text></g>
+    <g class="gray"><rect class="pill" x="460.82" y="535.02" width="110" height="30" rx="10"/><text x="515.82" y="555.62" class="badge">not eligible</text></g>
+    <g class="gray"><rect class="pill" x="267" y="691.51" width="108" height="51" rx="10"/><text x="321" y="712.11" class="badge">documents</text><text x="321" y="733.11" class="badge">provided</text></g>
+    <g class="gray"><rect class="pill" x="188" y="869.01" width="100" height="30" rx="10"/><text x="238" y="889.61" class="badge">docs valid</text></g>
+    <g class="gray"><rect class="pill" x="317.47" y="869.01" width="114" height="30" rx="10"/><text x="374.47" y="889.61" class="badge">docs invalid</text></g>
+  </g>
+</svg>

@@ -1,29 +1,20 @@
-# journey-guided-agent
+# A journey-guided conversation agent
 
-A minimal, dependency-free runtime for **instruction-following, customer-facing
-agents**: a typed conversational state machine (*journeys*), a policy layer of
-condition-action rules (*guidelines*), a domain glossary, and deterministic
-business tools — demonstrated on a loan-approval agent that cannot be talked
-into approving anything.
+Follow a scripted loan application through a Python state machine. Each
+turn combines the current stage of the conversation, policy rules, a
+glossary and deterministic tools. The rules and sample decisions are
+illustrative.
 
-## Why
+## How decisions are made
 
-Customer-facing agents fail in two characteristic ways: they either escalate
-to a human too quickly, or they confidently mislead the user. And with real
-money on the line, even the worst 0.001% of conversations matters. Prompting
-alone can't fix this — you cannot vibe-prompt an agent into reliable behavior.
-What works is **engineering the behavior**: encode the multi-step flow as an
-explicit journey, encode business policy as guidelines evaluated every turn,
-and keep the actual decisions (eligibility, document checks) inside
-deterministic tools the conversation layer can never override.
+The journey decides which information to collect next. Guidelines respond
+to requests such as skipping a check, while the eligibility and document
+tools determine whether the application can advance. The conversation
+uses regular expressions to extract inputs, so the examples run locally
+without a language model or API key.
 
-This repo implements that architecture from scratch in pure Python — no LLM,
-no API keys — so the control mechanics are fully inspectable and testable.
-The same primitives (journeys, guidelines, glossary, tools) appear in
-production frameworks such as [Parlant](https://github.com/emcie-co/parlant),
-where an LLM handles the language layer while the structure enforces
-behavior; here a regex slot-extractor stands in for the LLM so every run is
-reproducible.
+The project illustrates concepts from [Parlant](https://github.com/emcie-co/parlant)
+with a deterministic language layer.
 
 ### The loan-approval journey
 
@@ -66,20 +57,7 @@ journey-guided-agent/
 
 ## Journey diagram
 
-```mermaid
-stateDiagram-v2
-    [*] --> ask_loan_type
-    ask_loan_type --> collect_details: loan type captured
-    collect_details --> eligibility_check: amount + income captured
-    eligibility_check --> ask_documents: eligible
-    eligibility_check --> end_ineligible: not eligible
-    ask_documents --> process_docs: documents provided
-    process_docs --> end_approved: docs valid
-    process_docs --> end_invalid_docs: docs invalid
-    end_approved --> [*]
-    end_ineligible --> [*]
-    end_invalid_docs --> [*]
-```
+![Loan journey from the initial question through eligibility and document checks to a terminal decision.](docs/journey-states.svg)
 
 ## Run it
 
@@ -90,7 +68,7 @@ python demo.py --interactive # chat with the agent yourself
 ```
 
 Scenario 3 is the point of the exercise: the user demands instant approval,
-name-drops the CEO, and requests $600,000 on a $50,000 income. The pressure
+name-drops the CEO, and requests `$600,000` on a `$50,000` income. The pressure
 guideline fires every time, the journey keeps requiring the same steps, and
 the final rejection comes from `check_eligibility` — a function the
 conversation cannot influence.
